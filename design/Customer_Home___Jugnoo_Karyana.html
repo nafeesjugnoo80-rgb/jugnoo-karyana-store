@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Home — Jugnoo Karyana Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04fa27c5063f6758===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'jugnoo-emerald': '#0F6B46',
+        'jugnoo-amber': '#F59E0B',
+        'jugnoo-amber-soft': '#FEF3C7',
+        'jugnoo-charcoal': '#1F2937',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#0F6B46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4EA',
+        'light-on-primary-container': '#002112',
+        'light-secondary': '#F59E0B',
+        'light-on-secondary': '#1F2937',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#472A00',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1F2937',
+        'light-surface-container-low': '#F8FAF9',
+        'light-surface-container': '#F1F5F3',
+        'light-surface-container-high': '#E5ECE8',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#9CA3AF',
+        'light-outline-variant': '#E5E7EB',
+        'dark-primary': '#6ABB90',
+        'dark-on-primary': '#002112',
+        'dark-primary-container': '#003822',
+        'dark-on-primary-container': '#BFFFD8',
+        'dark-secondary': '#FBBF24',
+        'dark-on-secondary': '#1F2937',
+        'dark-secondary-container': '#472A00',
+        'dark-on-secondary-container': '#FFEEDE',
+        'dark-surface': '#111815',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-container-low': '#16201C',
+        'dark-surface-container': '#1D2A24',
+        'dark-surface-container-high': '#26362F',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-24 relative">
+
+    <!-- Top Brand & Location Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin pt-gutter-md pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <!-- Brand Logo + Name -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-md bg-light-primary flex items-center justify-center shrink-0">
+            <!-- Custom Firefly + Grocery Leaf/Basket SVG Logo -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 10H19L17.5 18.5C17.3 19.4 16.5 20 15.6 20H8.4C7.5 20 6.7 19.4 6.5 18.5L5 10Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path>
+              <path d="M8.5 10C8.5 7.5 10 5.5 12 4.5C14 5.5 15.5 7.5 15.5 10" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"></path>
+              <circle cx="12" cy="14" r="2.2" fill="#FBBF24"></circle>
+              <path d="M12 10.5V9M14.8 11.8L16 10.8M9.2 11.8L8 10.8" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight">Jugnoo Karyana</span>
+            <span id="greeting-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Assalam-o-Alaikum, Hamza</span>
+          </div>
+        </div>
+
+        <!-- Bilingual Toggle + Cart Icon -->
+        <div class="flex items-center gap-gutter-sm">
+          <button id="lang-toggle-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" onclick="toggleLanguage()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">translate</span>
+            <span id="lang-label" data-design-text-token="label-sm" class="font-label text-label-sm">EN / اردو</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open Cart with 3 items" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_basket</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-4 h-4 px-gutter-xs rounded-full bg-light-secondary text-light-on-secondary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">3</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Delivery Location Selector -->
+      <button type="button" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-left">
+        <div class="flex items-center gap-gutter-xs min-w-0">
+          <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface truncate">Gulshan-e-Iqbal, Block 4, Karachi</span>
+        </div>
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+      </button>
+
+      <!-- Bilingual Search Bar -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant focus-within:border-light-primary focus-within:bg-light-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input id="search-input-01" type="search" aria-label="Search groceries in English or Roman Urdu" placeholder="Search Aata, Cheeni, Oil, Daal..." class="w-full bg-transparent border-none p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </form>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex flex-col gap-gutter-xl px-page-margin pt-gutter-lg">
+
+      <!-- Free Delivery Strip -->
+      <div class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_shipping</span>
+          <span id="promo-strip-text" data-design-text-token="label-md" class="font-label text-label-md">Free Delivery on orders above Rs. 2,000</span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">45m</span>
+      </div>
+
+      <!-- Promotional Hero Banner -->
+      <section aria-label="Promotions">
+        <div class="relative rounded-lg overflow-hidden bg-light-primary min-h-[156px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3z11vG8nTchMagCNqL5IMwdZCSqCzcd7hyME9K2HhIaHSqDOifGBn-3PP9dlGDmyCYuuuNrf3ZEbYVQqDRBdR30ARPtT9wPkCSlvnIH1YhFPi7GraAeSeh6sLQ7Zf7khD3U4UujHkSoa9RWE00a5qIDIq_3vgBd9Ke9jwTZv-aTNnXwAHpxWSdCoJxzhn36DLHq0TbtN6Uw7kewrLkBJ9uFAd0Vc7RPl9j0bWhmawBUR-2ltcUw" alt="Fresh Ramzan Ration Packs with flour, rice, and cooking oil" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="1c814cee89b490e3===../../images/ramzan_banner.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/80 to-light-primary/20"></div>
+          <div class="relative z-10 p-gutter-lg flex flex-col items-start gap-gutter-sm max-w-[75%]">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Mahana Rashan</span>
+            </span>
+            <h1 id="hero-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary text-balance">
+              Fresh Ramzan Ration Packs
+            </h1>
+            <p id="hero-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">
+              Save Rs. 450 on monthly Aata, Oil, Rice &amp; Daal bundles.
+            </p>
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-secondary text-light-on-secondary">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Order Pack</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Grid (9 Categories) -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="categories-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="categories-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Shop by Category</h2>
+          <a href="#all-categories" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">View All</a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm items-stretch">
+          <!-- 1: Atta/Rice/Pulses -->
+          <a href="#atta" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rice_bowl</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Atta, Rice &amp; Daal</span>
+          </a>
+
+          <!-- 2: Cooking Oil & Ghee -->
+          <a href="#oil" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">water_drop</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Oil &amp; Ghee</span>
+          </a>
+
+          <!-- 3: Spices & Masala -->
+          <a href="#spices" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_fire_department</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Spices &amp; Masala</span>
+          </a>
+
+          <!-- 4: Tea & Beverages -->
+          <a href="#tea" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">emoji_food_beverage</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Tea &amp; Drinks</span>
+          </a>
+
+          <!-- 5: Dairy & Eggs -->
+          <a href="#dairy" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">egg</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Dairy &amp; Eggs</span>
+          </a>
+
+          <!-- 6: Snacks & Bakery -->
+          <a href="#snacks" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bakery_dining</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Snacks &amp; Bakery</span>
+          </a>
+
+          <!-- 7: Household & Cleaning -->
+          <a href="#household" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cleaning_services</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Household</span>
+          </a>
+
+          <!-- 8: Personal Care -->
+          <a href="#personal" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Personal Care</span>
+          </a>
+
+          <!-- 9: Baby Products -->
+          <a href="#baby" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-sm flex flex-col items-center text-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">child_care</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Baby Products</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Daily Essentials Product Grid -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="essentials-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="essentials-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Daily Essentials</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Today&#39;s Rates</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Product 1: Chakki Aata -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="relative w-full h-28 rounded-md bg-light-surface-container-low overflow-hidden flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q" alt="Chakki Fresh Aata 10kg bag" class="w-full h-full object-cover" data-stitch-original-src="6f8ab16d71501f70===../../images/chakki_aata.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-1.5 left-1.5 px-gutter-xs py-0.5 rounded-full bg-light-secondary text-light-on-secondary">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">8% OFF</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chakki Fresh Aata</h3>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">10 kg</span>
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">In Stock</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rs. 1,450</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">1,580</span>
+              </div>
+              <!-- Active Quantity Stepper -->
+              <div class="flex items-center justify-between rounded-md bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs">
+                <button type="button" aria-label="Decrease quantity" class="w-6 h-6 flex items-center justify-center rounded-sm hover:opacity-80">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+                </button>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">1</span>
+                <button type="button" aria-label="Increase quantity" class="w-6 h-6 flex items-center justify-center rounded-sm hover:opacity-80">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Cooking Oil -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="relative w-full h-28 rounded-md bg-light-surface-container-low overflow-hidden flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3oOVNWcVFz7P0vfQUiO4oT8cIuKlX6Ozds4d6umeYgr8ttXU8aPEEcmmv4e90vGawWty9PfjTam3Jnfq0zgasQI537iHmGG4wq-TAvMINFP6wrj2wODKtdvYDCsqtY3ad469FmcKHgnFjRrCgwsS3zVUCXsrRS_t7f2LgE5dIeB5tHf2DwHUNuysBLcs8nWWALn2-38ms3XEfw5wK5BfakJNardBC4nOn6h62w2HBYNvziro" alt="Dalda Cooking Oil 5L bottle" class="w-full h-full object-cover" data-stitch-original-src="584d5f27cc3f16d3===../../images/cooking_oil.jpg">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dalda Cooking Oil</h3>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">5 L</span>
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">In Stock</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rs. 2,590</span>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md bg-light-primary text-light-on-primary hover:opacity-90">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Add to Cart</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 3: Basmati Rice -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="relative w-full h-28 rounded-md bg-light-surface-container-low overflow-hidden flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZVV4z2AaDn68sbmU4q8egGO8d1jM3zBUO1FrlmtlaI9WPp3unDWzBEalcGWLDbQRRvSQTRjgryZIuuhFeCtXAJxcMHFG66d0oTJlViYAIIrfRmF34nEzL9uJc3utZet_pLp1F_SWlz232_mIVcsCppBWOfJOAEWfn1cqKoDbLO5ezmWCwEShtj8bL4OQwzk66kykm791hpqxrSrDXdAo14DIWe61ZVFH99oi77ST1zdFRI2jZ" alt="Super Kernel Basmati Rice 5kg" class="w-full h-full object-cover" data-stitch-original-src="e2ede2914a9b9d1b===../../images/basmati_rice.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-1.5 left-1.5 px-gutter-xs py-0.5 rounded-full bg-light-secondary text-light-on-secondary">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">12% OFF</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Super Basmati Rice</h3>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">5 kg</span>
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">In Stock</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rs. 1,850</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">2,100</span>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md bg-light-primary text-light-on-primary hover:opacity-90">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Add to Cart</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 4: Tapal Danedar Tea -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="relative w-full h-28 rounded-md bg-light-surface-container-low overflow-hidden flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj7Lj-zo2F1OI_-uO0lR_CPwM1VBAHPMbd9iqUwzcoC2J8achdgXSdiB_4nwwYXs8Td1GPSqt-T-SQMfoep9whRxwbGQ1XL8kawK7AjqvL0PohCrmsVBa0GuFfuB2ZEcH_tyXnHQCuNQ1qUGymDQUXOnBY3JChj5VkoC5eO2Htu5BbURXtMy2lzWUvkLDeX8h5iaUDi5oBCciv7co5oZ_ihKS20h6T2zUpTXEnHZH5nSuW" alt="Tapal Danedar Tea 900g" class="w-full h-full object-cover" data-stitch-original-src="3a1cad997a5f4424===../../images/tapal_tea.jpg">
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tapal Danedar Tea</h3>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">900 g</span>
+                <span class="px-gutter-xs py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">In Stock</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rs. 1,420</span>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md bg-light-primary text-light-on-primary hover:opacity-90">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Add to Cart</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Cart Summary Bar -->
+    <div class="fixed bottom-16 left-1/2 -translate-x-1/2 w-full max-w-[390px] px-page-margin z-30">
+      <div class="rounded-lg bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between shadow-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">3 items</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">Rs. 2,840</span>
+        </div>
+        <button type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-primary">
+          <span data-design-text-token="label-lg">View Cart</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom App Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-sm z-40 grid grid-cols-4 gap-gutter-xs">
+      <a href="#home" class="flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="#categories" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Categories</span>
+      </a>
+      <a href="#orders" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Orders</span>
+      </a>
+      <a href="#account" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Account</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    let isRomanUrdu = false;
+    function toggleLanguage() {
+      isRomanUrdu = !isRomanUrdu;
+      const greeting = document.getElementById('greeting-text');
+      const promo = document.getElementById('promo-strip-text');
+      const heroTitle = document.getElementById('hero-title');
+      const heroSub = document.getElementById('hero-sub');
+      const catHeading = document.getElementById('categories-heading');
+      const essHeading = document.getElementById('essentials-heading');
+      const searchInput = document.getElementById('search-input-01');
+      if (isRomanUrdu) {
+        greeting.textContent = 'Khush Aamdeed, Hamza';
+        promo.textContent = 'Rs. 2,000 se upar Free Delivery';
+        heroTitle.textContent = 'Taaza Ramzan Rashan Packs';
+        heroSub.textContent = 'Mahana Aata, Oil, Chawal aur Daal par Rs. 450 bachat.';
+        catHeading.textContent = 'Categories Dekhain';
+        essHeading.textContent = 'Rozana Zaroorat';
+        searchInput.placeholder = 'Aata, Cheeni, Oil ya Daal talash karein...';
+      } else {
+        greeting.textContent = 'Assalam-o-Alaikum, Hamza';
+        promo.textContent = 'Free Delivery on orders above Rs. 2,000';
+        heroTitle.textContent = 'Fresh Ramzan Ration Packs';
+        heroSub.textContent = 'Save Rs. 450 on monthly Aata, Oil, Rice & Daal bundles.';
+        catHeading.textContent = 'Shop by Category';
+        essHeading.textContent = 'Daily Essentials';
+        searchInput.placeholder = 'Search Aata, Cheeni, Oil, Daal...';
+      }
+    }
+  </script>
+
+
+</body></html>

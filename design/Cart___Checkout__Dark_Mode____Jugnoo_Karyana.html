@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout (Dark Mode) — Jugnoo Karyana Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04fa27c5063f6758===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'jugnoo-emerald': '#0F6B46',
+        'jugnoo-amber': '#F59E0B',
+        'jugnoo-amber-soft': '#FEF3C7',
+        'jugnoo-charcoal': '#1F2937',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#0F6B46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4EA',
+        'light-on-primary-container': '#002112',
+        'light-secondary': '#F59E0B',
+        'light-on-secondary': '#1F2937',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#472A00',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1F2937',
+        'light-surface-container-low': '#F8FAF9',
+        'light-surface-container': '#F1F5F3',
+        'light-surface-container-high': '#E5ECE8',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#9CA3AF',
+        'light-outline-variant': '#E5E7EB',
+        'dark-primary': '#6ABB90',
+        'dark-on-primary': '#002112',
+        'dark-primary-container': '#003822',
+        'dark-on-primary-container': '#BFFFD8',
+        'dark-secondary': '#FBBF24',
+        'dark-on-secondary': '#1F2937',
+        'dark-secondary-container': '#472A00',
+        'dark-on-secondary-container': '#FFEEDE',
+        'dark-surface': '#111815',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-container-low': '#16201C',
+        'dark-surface-container': '#1D2A24',
+        'dark-surface-container-high': '#26362F',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col pb-24 relative">
+
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../customer-home-dark/CustomerHomeDark.html" aria-label="Back to Store" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Cart &amp; Checkout</h1>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary">2 items</span>
+    </header>
+
+    <main class="flex flex-col gap-gutter-xl px-page-margin pt-gutter-lg">
+
+      <!-- Cart Items -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="cart-items-heading">
+        <h2 id="cart-items-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Your Basket</h2>
+
+        <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q" alt="Chakki Fresh Aata 10kg" class="w-14 h-14 rounded-md object-cover bg-light-surface-container dark:bg-dark-surface-container-high shrink-0" data-stitch-original-src="6f8ab16d71501f70===../../images/chakki_aata.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Chakki Fresh Aata</h3>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">10 kg • Rs. 1,450</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-sm py-gutter-xs shrink-0">
+            <button type="button" aria-label="Decrease Aata" class="w-5 h-5 flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+            </button>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">1</span>
+            <button type="button" aria-label="Increase Aata" class="w-5 h-5 flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj7Lj-zo2F1OI_-uO0lR_CPwM1VBAHPMbd9iqUwzcoC2J8achdgXSdiB_4nwwYXs8Td1GPSqt-T-SQMfoep9whRxwbGQ1XL8kawK7AjqvL0PohCrmsVBa0GuFfuB2ZEcH_tyXnHQCuNQ1qUGymDQUXOnBY3JChj5VkoC5eO2Htu5BbURXtMy2lzWUvkLDeX8h5iaUDi5oBCciv7co5oZ_ihKS20h6T2zUpTXEnHZH5nSuW" alt="Tapal Danedar Tea 900g" class="w-14 h-14 rounded-md object-cover bg-light-surface-container dark:bg-dark-surface-container-high shrink-0" data-stitch-original-src="3a1cad997a5f4424===../../images/tapal_tea.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Tapal Danedar Tea</h3>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">900 g • Rs. 1,420</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-sm py-gutter-xs shrink-0">
+            <button type="button" aria-label="Decrease Tea" class="w-5 h-5 flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+            </button>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">1</span>
+            <button type="button" aria-label="Increase Tea" class="w-5 h-5 flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Delivery Details -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="delivery-details-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="delivery-details-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Delivery Details</h2>
+          <button type="button" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">my_location</span>
+            <span data-design-text-token="label-sm">Attach GPS Pin</span>
+          </button>
+        </div>
+
+        <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Customer Full Name *</span>
+            <input type="text" value="Tariq Mahmood" class="w-full rounded-md bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-xs text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-0">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Mobile Number *</span>
+            <input type="tel" value="0321-4589210" class="w-full rounded-md bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface focus:ring-0">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Complete Delivery Address *</span>
+            <textarea rows="2" class="w-full rounded-md bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-xs text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-0">House 14-B, Street 6, Gulshan-e-Iqbal Block 4, Karachi</textarea>
+          </label>
+        </div>
+      </section>
+
+      <!-- Delivery Slot -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="slot-heading">
+        <h2 id="slot-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Delivery Slot</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-lg bg-light-primary-container dark:bg-dark-primary-container border border-light-primary dark:border-dark-primary p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container dark:text-dark-on-primary-container">Express</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container dark:text-dark-on-primary-container">45–60 mins</span>
+          </div>
+
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Scheduled</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">schedule</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Morning / Evening</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Payment Method -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="payment-heading">
+        <h2 id="payment-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Payment Method</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Cash (COD)</span>
+          </div>
+          <div class="rounded-md bg-light-primary-container dark:bg-dark-primary-container border border-light-primary dark:border-dark-primary px-gutter-md py-gutter-sm flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container dark:text-dark-on-primary-container">JazzCash</span>
+          </div>
+        </div>
+
+        <div class="rounded-lg bg-light-secondary-container dark:bg-dark-secondary-container border border-light-secondary dark:border-dark-secondary p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container dark:text-dark-on-secondary-container">Send to Store JazzCash</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-secondary-container dark:text-dark-on-secondary-container tabular-nums">0300-1234567</span>
+          </div>
+          <input type="text" placeholder="Enter Transaction ID (TID)" class="w-full rounded-md bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface focus:ring-0">
+          <button type="button" class="w-full py-gutter-sm px-gutter-md rounded-md bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Upload Payment Screenshot</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Bill Summary -->
+      <section class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm" aria-labelledby="bill-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="bill-heading" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Bill Summary</h2>
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">RAMZAN200</span>
+          </span>
+        </div>
+        <div class="flex justify-between text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span data-design-text-token="body-md">Subtotal</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">Rs. 2,870</span>
+        </div>
+        <div class="flex justify-between text-body-md text-light-primary dark:text-dark-primary">
+          <span data-design-text-token="body-md">Delivery Charges</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">Rs. 0</span>
+        </div>
+        <div class="flex justify-between text-body-md text-light-primary dark:text-dark-primary">
+          <span data-design-text-token="body-md">Promo Discount</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">- Rs. 200</span>
+        </div>
+        <div class="flex justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant text-title-md text-light-on-surface dark:text-dark-on-surface">
+          <span data-design-text-token="title-md" class="font-headline">Grand Total</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">Rs. 2,670</span>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface dark:bg-dark-surface border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md z-40">
+      <a href="../order-tracking-dark/OrderTrackingDark.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-md bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary hover:opacity-90">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Place Order — Rs. 2,670</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+  </div>
+
+
+
+</body></html>

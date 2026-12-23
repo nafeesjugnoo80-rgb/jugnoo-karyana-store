@@ -1,0 +1,6 @@
+{
+  "name": "Jugnoo Karyana Store",
+  "description": "Real-time grocery ordering and store owner management app with bilingual English/Roman Urdu support, light and dark modes, cart and checkout with JazzCash/EasyPaisa/COD, live order tracking, and inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

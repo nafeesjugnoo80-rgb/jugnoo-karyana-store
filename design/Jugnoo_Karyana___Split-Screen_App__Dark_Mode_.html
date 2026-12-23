@@ -1,0 +1,1470 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jugnoo Karyana Store — Split-Screen Live App (Dark Mode)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04fa27c5063f6758===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'jugnoo-emerald': '#0F6B46',
+        'jugnoo-amber': '#F59E0B',
+        'jugnoo-amber-soft': '#FEF3C7',
+        'jugnoo-charcoal': '#1F2937',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#0F6B46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4EA',
+        'light-on-primary-container': '#002112',
+        'light-secondary': '#F59E0B',
+        'light-on-secondary': '#1F2937',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#472A00',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1F2937',
+        'light-surface-container-low': '#F8FAF9',
+        'light-surface-container': '#F1F5F3',
+        'light-surface-container-high': '#E5ECE8',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#9CA3AF',
+        'light-outline-variant': '#E5E7EB',
+        'dark-primary': '#6ABB90',
+        'dark-on-primary': '#002112',
+        'dark-primary-container': '#003822',
+        'dark-on-primary-container': '#BFFFD8',
+        'dark-secondary': '#FBBF24',
+        'dark-on-secondary': '#1F2937',
+        'dark-secondary-container': '#472A00',
+        'dark-on-secondary-container': '#FFEEDE',
+        'dark-surface': '#111815',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-container-low': '#16201C',
+        'dark-surface-container': '#1D2A24',
+        'dark-surface-container-high': '#26362F',
+        'dark-on-surface-variant': '#D1D5DB',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Montserrat:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.35); }
+      50% { box-shadow: 0 0 0 6px rgba(251, 191, 36, 0); }
+    }
+    .alert-pulse { animation: pulseGlow 1.8s infinite; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-body antialiased min-h-screen">
+
+  <!-- TOP GLOBAL BAR -->
+  <header class="sticky top-0 z-40 bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container border-b border-light-outline-variant dark:border-dark-outline-variant shadow-sm">
+    <div class="max-w-[1600px] mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div id="global-logo-wrap" class="w-9 h-9 rounded-lg bg-light-surface dark:bg-dark-surface flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+          <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Jugnoo Karyana Logo">
+            <circle cx="20" cy="9" r="5" fill="#FBBF24"></circle>
+            <ellipse cx="14.5" cy="8.5" rx="3.5" ry="2" transform="rotate(-25 14.5 8.5)" fill="#FFEEDE"></ellipse>
+            <ellipse cx="25.5" cy="8.5" rx="3.5" ry="2" transform="rotate(25 25.5 8.5)" fill="#FFEEDE"></ellipse>
+            <path d="M9 17H13L15.8 27H28.5L31 19H14.5" stroke="#6ABB90" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="17" cy="31.5" r="2.2" fill="#6ABB90"></circle>
+            <circle cx="27" cy="31.5" r="2.2" fill="#6ABB90"></circle>
+            <path d="M21 15C21 13 23.5 11.5 25.5 13C24 15 22.5 16 21 15Z" fill="#6ABB90"></path>
+            <path d="M17.5 15.5C16.5 13.5 18 11.5 19.5 12.5C19.5 14 18.8 15.2 17.5 15.5Z" fill="#FBBF24"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="global-store-name" class="font-display font-bold text-base sm:text-lg tracking-tight uppercase">JUGNOO KARYANA STORE</span>
+            <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-primary dark:bg-dark-on-primary"></span>
+              Live Sync
+            </span>
+          </div>
+          <p class="text-body-sm text-light-on-primary/80 dark:text-dark-on-primary-container/80 hidden sm:block">Dark Mode Split-Screen Prototype • Customer Ordering &amp; Store Owner Panel</p>
+        </div>
+      </div>
+
+      <!-- Mobile/Tablet Panel Switcher -->
+      <div class="flex lg:hidden items-center bg-light-on-primary/15 dark:bg-dark-surface/40 p-1 rounded-full">
+        <button id="mobile-tab-customer" onclick="switchMobilePanel(&#39;customer&#39;)" class="px-3 py-1.5 rounded-full text-label-md transition-colors bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">
+          Customer App
+        </button>
+        <button id="mobile-tab-admin" onclick="switchMobilePanel(&#39;admin&#39;)" class="px-3 py-1.5 rounded-full text-label-md transition-colors text-light-on-primary dark:text-dark-on-primary-container">
+          Admin Panel <span id="mobile-admin-badge" class="ml-1 px-1.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm">0</span>
+        </button>
+      </div>
+
+      <!-- Global Bilingual Toggle -->
+      <div class="flex items-center gap-2">
+        <div class="flex items-center bg-light-on-primary/15 dark:bg-dark-surface/40 p-0.5 rounded-full border border-light-on-primary/20 dark:border-dark-outline-variant">
+          <button id="lang-btn-en" onclick="setLanguage(&#39;en&#39;)" class="px-2.5 py-1 rounded-full text-label-sm transition-colors bg-light-surface dark:bg-dark-primary text-light-primary dark:text-dark-on-primary">EN</button>
+          <button id="lang-btn-ur" onclick="setLanguage(&#39;ur&#39;)" class="px-2.5 py-1 rounded-full text-label-sm transition-colors text-light-on-primary dark:text-dark-on-primary-container">Roman Urdu</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- SPLIT-SCREEN WORKSPACE -->
+  <main class="max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-screen pb-24">
+
+    <!-- ========================================================= -->
+    <!-- LEFT PANEL: CUSTOMER APP (DARK MODE)                      -->
+    <!-- ========================================================= -->
+    <section id="customer-panel" class="lg:col-span-6 lg:border-r border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col min-h-screen">
+
+      <!-- Customer Sub-Header -->
+      <div class="sticky top-14 sm:top-16 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-4 pt-3 pb-2.5 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="px-2 py-0.5 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container text-label-sm uppercase tracking-wide shrink-0" data-i18n="customerViewTag">Customer App</span>
+            <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant flex items-center gap-1 truncate">
+              <span class="material-symbols-outlined text-[16px] text-light-primary dark:text-dark-primary shrink-0">location_on</span>
+              <span data-i18n="deliveryArea" class="truncate">Gulberg / Model Town, Lahore</span>
+            </span>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="setCustomerTab(&#39;shop&#39;)" id="cust-nav-shop" class="px-2.5 py-1 rounded-full text-label-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors" data-i18n="tabShop">Shop</button>
+            <button onclick="setCustomerTab(&#39;cart&#39;)" id="cust-nav-cart" class="px-2.5 py-1 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">shopping_cart</span>
+              <span data-i18n="tabCart">Cart</span>
+              <span id="cart-badge-count" class="px-1.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm tabular-nums">0</span>
+            </button>
+            <button onclick="setCustomerTab(&#39;orders&#39;)" id="cust-nav-orders" class="px-2.5 py-1 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">local_shipping</span>
+              <span data-i18n="tabOrders">Orders</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div id="customer-search-wrap" class="relative">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span>
+          <input id="customer-search-input" type="text" oninput="renderCustomerCatalog()" placeholder="Search Aata, Cheeni, Oil, Daal, Chai..." class="w-full pl-9 pr-9 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary outline-none">
+          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+
+        <!-- Sticky Quick-Scroll Category Pills + In-Stock Filter -->
+        <div class="flex items-center gap-2">
+          <button id="in-stock-filter-btn" type="button" onclick="toggleInStockFilter()" class="shrink-0 px-2.5 py-1.5 rounded-full text-label-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface flex items-center gap-1 transition-colors">
+            <span class="material-symbols-outlined text-[14px]">check_circle</span>
+            <span data-i18n="inStockOnly">In Stock</span>
+          </button>
+          <div id="category-pills-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5 flex-1"></div>
+        </div>
+      </div>
+
+      <!-- CUSTOMER TAB 1: SHOP CATALOG -->
+      <div id="cust-view-shop" class="p-4 space-y-6 flex-1">
+        <!-- Promo Banner -->
+        <div class="rounded-lg bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container p-4 flex items-center justify-between gap-3 shadow-sm border border-light-outline-variant/20 dark:border-dark-outline-variant">
+          <div class="space-y-1">
+            <span class="inline-block px-2 py-0.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm" data-i18n="promoBadge">Jugnoo Special</span>
+            <h2 class="font-display font-bold text-title-lg" id="customer-promo-headline">Free Delivery on orders above Rs. 2,000</h2>
+            <p class="text-body-sm text-light-on-primary/85 dark:text-dark-on-primary-container/85" data-i18n="promoSub">Fresh Chakki Aata, Daalain &amp; Cooking Oil delivered in 45 mins.</p>
+          </div>
+          <div class="w-16 h-16 rounded-lg bg-light-surface/15 dark:bg-dark-surface/30 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[36px] text-light-secondary dark:text-dark-secondary">bolt</span>
+          </div>
+        </div>
+
+        <!-- Category Sections Container -->
+        <div id="customer-categories-container" class="space-y-7"></div>
+      </div>
+
+      <!-- CUSTOMER TAB 2: CART & CHECKOUT -->
+      <div id="cust-view-cart" class="hidden p-4 space-y-5 flex-1">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display font-bold text-headline-md text-light-on-surface dark:text-dark-on-surface" data-i18n="cartTitle">Your Shopping Cart</h2>
+          <button onclick="setCustomerTab(&#39;shop&#39;)" class="text-label-md text-light-primary dark:text-dark-primary hover:underline flex items-center gap-1">
+            <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+            <span data-i18n="continueShopping">Add More Items</span>
+          </button>
+        </div>
+
+        <div id="cart-items-container" class="space-y-2.5"></div>
+
+        <div id="cart-bill-card" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 space-y-2">
+          <div class="flex justify-between text-body-md">
+            <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" data-i18n="subtotalLabel">Subtotal</span>
+            <span id="bill-subtotal" class="font-mono text-mono-md tabular-nums">Rs. 0</span>
+          </div>
+          <div class="flex justify-between text-body-md">
+            <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" data-i18n="deliveryFeeLabel">Delivery Fee</span>
+            <span id="bill-delivery" class="font-mono text-mono-md tabular-nums">Rs. 0</span>
+          </div>
+          <div id="free-delivery-hint" class="text-body-sm text-light-primary dark:text-dark-on-primary-container bg-light-primary-container dark:bg-dark-primary-container px-2.5 py-1.5 rounded-sm"></div>
+          <div class="border-t border-light-outline-variant dark:border-dark-outline-variant pt-2 flex justify-between items-center">
+            <span class="font-title font-semibold text-title-md" data-i18n="grandTotalLabel">Grand Total</span>
+            <span id="bill-total" class="font-mono text-title-lg font-bold text-light-primary dark:text-dark-primary tabular-nums">Rs. 0</span>
+          </div>
+        </div>
+
+        <form id="checkout-form" onsubmit="placeOrder(event)" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 space-y-4 shadow-sm">
+          <h3 class="font-display font-bold text-title-md text-light-on-surface dark:text-dark-on-surface border-b border-light-outline-variant dark:border-dark-outline-variant pb-2" data-i18n="deliveryDetailsTitle">Delivery &amp; Payment Details</h3>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1" data-i18n="fullNameLabel">Full Name *</label>
+              <input id="chk-name" type="text" required placeholder="e.g. Bilal Ahmed" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary outline-none">
+            </div>
+            <div>
+              <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1" data-i18n="phoneLabel">Mobile Number *</label>
+              <input id="chk-phone" type="tel" required placeholder="0300-1234567" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1" data-i18n="addressLabel">Complete Delivery Address *</label>
+            <textarea id="chk-address" rows="2" required placeholder="House #, Street #, Block / Mohalla, Nearest Landmark" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary outline-none"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1" data-i18n="orderNoteLabel">Order Note (Optional)</label>
+            <input id="chk-note" type="text" placeholder="e.g. Fresh eggs dena, gate par bell bajana" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary outline-none">
+          </div>
+
+          <div>
+            <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1.5" data-i18n="slotLabel">Delivery Slot</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="deliverySlot" value="Express (45-60 mins)" checked class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">Express (45-60m)</span>
+              </label>
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="deliverySlot" value="Scheduled Morning (9 AM - 12 PM)" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">Morning Slot</span>
+              </label>
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="deliverySlot" value="Scheduled Evening (5 PM - 8 PM)" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">Evening Slot</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1.5" data-i18n="paymentMethodLabel">Payment Method</label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="paymentMethod" value="COD" checked onchange="togglePaymentDetails()" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">Cash on Delivery</span>
+              </label>
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="paymentMethod" value="JazzCash" onchange="togglePaymentDetails()" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">JazzCash</span>
+              </label>
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="paymentMethod" value="EasyPaisa" onchange="togglePaymentDetails()" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">EasyPaisa</span>
+              </label>
+              <label class="cursor-pointer border border-light-outline-variant dark:border-dark-outline-variant rounded-sm p-2.5 flex items-center gap-2 has-[:checked]:border-light-primary dark:has-[:checked]:border-dark-primary has-[:checked]:bg-light-primary-container dark:has-[:checked]:bg-dark-primary-container">
+                <input type="radio" name="paymentMethod" value="Bank Transfer" onchange="togglePaymentDetails()" class="text-light-primary dark:text-dark-primary">
+                <span class="text-body-sm font-semibold">Bank Transfer</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="online-payment-box" class="hidden rounded-md bg-light-secondary-container/60 dark:bg-dark-secondary-container border border-light-secondary/40 dark:border-dark-secondary/40 p-3 space-y-2.5">
+            <div class="text-body-sm text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="font-semibold" data-i18n="sendPaymentTo">Send payment to:</span>
+              <p id="payment-account-info" class="font-mono text-mono-md mt-0.5"></p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Transaction ID (TID)</label>
+                <input id="chk-tid" type="text" placeholder="e.g. 098234112" class="w-full px-2.5 py-1.5 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-body-sm">
+              </div>
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Payment Screenshot (Optional)</label>
+                <input id="chk-receipt" type="file" accept="image/*" onchange="handleReceiptUpload(event)" class="w-full text-body-sm file:mr-2 file:py-1 file:px-2.5 file:rounded-sm file:border-0 file:bg-light-primary dark:file:bg-dark-primary file:text-light-on-primary dark:file:text-dark-on-primary file:text-label-sm cursor-pointer">
+              </div>
+            </div>
+            <div id="chk-receipt-preview-wrap" class="hidden flex items-center gap-2">
+              <img id="chk-receipt-preview" src alt="Receipt Preview" class="w-12 h-12 object-cover rounded-sm border border-light-outline-variant dark:border-dark-outline-variant">
+              <span class="text-body-sm text-success dark:text-dark-primary font-semibold">Screenshot attached</span>
+            </div>
+          </div>
+
+          <button type="submit" id="place-order-btn" class="w-full py-3 rounded-md bg-light-secondary dark:bg-dark-secondary hover:bg-light-secondary/90 dark:hover:bg-dark-secondary/90 text-light-on-secondary dark:text-dark-on-secondary font-display font-bold text-title-md shadow-sm transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[20px]">check_circle</span>
+            <span data-i18n="placeOrderBtn">Place Order</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- CUSTOMER TAB 3: LIVE ORDER TRACKING -->
+      <div id="cust-view-orders" class="hidden p-4 space-y-4 flex-1">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display font-bold text-headline-md text-light-on-surface dark:text-dark-on-surface" data-i18n="liveTrackingTitle">Live Order Tracking</h2>
+          <button onclick="setCustomerTab(&#39;shop&#39;)" class="text-label-md text-light-primary dark:text-dark-primary hover:underline" data-i18n="backToShop">Back to Shop</button>
+        </div>
+        <div id="customer-orders-list" class="space-y-4"></div>
+      </div>
+
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- RIGHT PANEL: STORE OWNER ADMIN DASHBOARD (DARK MODE)      -->
+    <!-- ========================================================= -->
+    <section id="admin-panel" class="hidden lg:flex lg:col-span-6 bg-light-surface-container-low dark:bg-dark-surface-container-low flex-col min-h-screen">
+
+      <!-- Admin Sub-Header -->
+      <div class="sticky top-14 sm:top-16 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-4 py-3 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container text-label-sm uppercase tracking-wide">Store Owner Panel</span>
+            <h2 class="font-display font-bold text-title-md text-light-on-surface dark:text-dark-on-surface">Admin Dashboard</h2>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button onclick="setAdminTab(&#39;orders&#39;)" id="admin-nav-orders" class="px-3 py-1.5 rounded-full text-label-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">receipt_long</span>
+              Orders
+              <span id="admin-pending-count" class="px-1.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm tabular-nums">0</span>
+            </button>
+            <button onclick="setAdminTab(&#39;inventory&#39;)" id="admin-nav-inventory" class="px-3 py-1.5 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">inventory_2</span>
+              Inventory &amp; Photos
+            </button>
+            <button onclick="setAdminTab(&#39;settings&#39;)" id="admin-nav-settings" class="px-3 py-1.5 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">settings</span>
+              Settings
+            </button>
+          </div>
+        </div>
+
+        <!-- Instant New-Order Alert Banner -->
+        <div id="admin-new-order-banner" class="hidden rounded-md bg-light-secondary-container dark:bg-dark-secondary-container border border-light-secondary dark:border-dark-secondary px-3.5 py-2.5 flex items-center justify-between gap-3 alert-pulse">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[22px] text-light-on-secondary-container dark:text-dark-on-secondary-container">notifications_active</span>
+            <div>
+              <p class="text-label-lg text-light-on-secondary-container dark:text-dark-on-secondary-container">New Customer Order Received!</p>
+              <p id="admin-new-order-desc" class="text-body-sm text-light-on-secondary-container/85 dark:text-dark-on-secondary-container/85">Check the Orders tab to accept and pack.</p>
+            </div>
+          </div>
+          <button onclick="dismissOrderAlert()" class="px-2.5 py-1 rounded-sm bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface text-label-sm border border-light-outline-variant dark:border-dark-outline-variant">Dismiss</button>
+        </div>
+      </div>
+
+      <div class="p-4 space-y-5 flex-1">
+        <!-- Sales Overview KPIs -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 shadow-sm">
+            <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Today&#39;s Orders</p>
+            <p id="kpi-orders" class="font-display font-bold text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums mt-0.5">0</p>
+          </div>
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 shadow-sm">
+            <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Total Revenue</p>
+            <p id="kpi-revenue" class="font-display font-bold text-headline-md text-light-primary dark:text-dark-primary tabular-nums mt-0.5">Rs. 0</p>
+          </div>
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 shadow-sm">
+            <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pending COD</p>
+            <p id="kpi-cod" class="font-display font-bold text-headline-md text-warning dark:text-dark-secondary tabular-nums mt-0.5">Rs. 0</p>
+          </div>
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 shadow-sm">
+            <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Out of Stock</p>
+            <p id="kpi-oos" class="font-display font-bold text-headline-md text-error dark:text-dark-secondary tabular-nums mt-0.5">0</p>
+          </div>
+        </div>
+
+        <!-- ADMIN TAB 1: ORDERS MANAGEMENT -->
+        <div id="admin-view-orders" class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-display font-bold text-title-lg text-light-on-surface dark:text-dark-on-surface">Live Orders Queue</h3>
+            <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Updates sync to Customer Tracker</span>
+          </div>
+          <div id="admin-orders-list" class="space-y-3"></div>
+        </div>
+
+        <!-- ADMIN TAB 2: INVENTORY & PHOTOS -->
+        <div id="admin-view-inventory" class="hidden space-y-5">
+          <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 shadow-sm space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold text-title-md text-light-on-surface dark:text-dark-on-surface flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary">add_box</span>
+                Add New Product
+              </h3>
+              <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Syncs instantly to Customer App</span>
+            </div>
+            <form id="add-product-form" onsubmit="addNewProduct(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Product Name *</label>
+                <input id="new-prod-name" type="text" required placeholder="e.g. Sufi Cooking Oil" class="w-full px-3 py-1.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Category *</label>
+                <select id="new-prod-cat" class="w-full px-3 py-1.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Rashan">Rashan (Atta, Chawal, Daal, Cheeni)</option>
+                  <option value="Cooking Oil &amp; Ghee">Cooking Oil &amp; Ghee</option>
+                  <option value="Spices &amp; Masala">Spices &amp; Masala</option>
+                  <option value="Tea &amp; Beverages">Tea &amp; Beverages</option>
+                  <option value="Dairy &amp; Eggs">Dairy &amp; Eggs</option>
+                  <option value="Household &amp; Cleaning">Household &amp; Cleaning</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Base Price (Rs. for 1kg / unit) *</label>
+                <input id="new-prod-price" type="number" min="1" required placeholder="e.g. 540" class="w-full px-3 py-1.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-sm text-light-on-surface dark:text-dark-on-surface mb-1">Default Weight / Unit</label>
+                <input id="new-prod-unit" type="text" value="1kg" placeholder="1kg, 1L, 1 Pack" class="w-full px-3 py-1.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex items-center gap-3">
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container text-label-md">
+                    <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+                    <span>Upload Photo</span>
+                    <input id="new-prod-photo" type="file" accept="image/*" onchange="previewNewProductPhoto(event)" class="hidden">
+                  </label>
+                  <img id="new-prod-preview" src alt="Preview" class="hidden w-10 h-10 rounded-sm object-cover border border-light-outline-variant dark:border-dark-outline-variant">
+                  <label class="inline-flex items-center gap-1.5 text-body-sm cursor-pointer">
+                    <input id="new-prod-stock" type="checkbox" checked class="rounded text-light-primary dark:text-dark-primary">
+                    <span>In Stock</span>
+                  </label>
+                </div>
+                <button type="submit" class="px-4 py-2 rounded-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-display font-bold text-label-lg">
+                  + Save Product
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div id="admin-inventory-list" class="space-y-4"></div>
+        </div>
+
+        <!-- ADMIN TAB 3: STORE SETTINGS -->
+        <div id="admin-view-settings" class="hidden space-y-4">
+          <form onsubmit="saveStoreSettings(event)" class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 shadow-sm space-y-4">
+            <h3 class="font-display font-bold text-title-lg text-light-on-surface dark:text-dark-on-surface border-b border-light-outline-variant dark:border-dark-outline-variant pb-2">Store Branding &amp; Payment Settings</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">Store Name</label>
+                <input id="set-store-name" type="text" required class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">Store Logo Upload</label>
+                <div class="flex items-center gap-2">
+                  <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-2 rounded-sm bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-label-md">
+                    <span class="material-symbols-outlined text-[18px]">upload</span>
+                    <span>Upload Logo</span>
+                    <input type="file" accept="image/*" onchange="handleLogoUpload(event)" class="hidden">
+                  </label>
+                  <button type="button" onclick="resetStoreLogo()" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-error">Reset Default</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">Delivery Fee (Rs.)</label>
+                <input id="set-delivery-fee" type="number" min="0" required class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">Free Delivery Threshold (Rs.)</label>
+                <input id="set-free-threshold" type="number" min="0" required class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">JazzCash Number</label>
+                <input id="set-jazzcash" type="text" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">EasyPaisa Number</label>
+                <input id="set-easypaisa" type="text" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+              <div>
+                <label class="block text-label-md text-light-on-surface dark:text-dark-on-surface mb-1">Bank / IBAN Details</label>
+                <input id="set-bank" type="text" class="w-full px-3 py-2 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface">
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <button type="button" onclick="resetDemoData()" class="text-body-sm text-error dark:text-dark-secondary hover:underline">Reset Demo Data</button>
+              <button type="submit" class="px-5 py-2 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-display font-bold text-label-lg">
+                Save Settings
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script data-stitch-original-script="6f8ab16d71501f70===../../images/chakki_aata.jpg|||e2ede2914a9b9d1b===../../images/basmati_rice.jpg|||2412f4b001775be9===../../images/daal_masoor.jpg|||312bb4bfd4d5b45c===../../images/sugar_cheeni.jpg|||584d5f27cc3f16d3===../../images/cooking_oil.jpg|||584d5f27cc3f16d3===../../images/cooking_oil.jpg|||2412f4b001775be9===../../images/daal_masoor.jpg|||2412f4b001775be9===../../images/daal_masoor.jpg|||3a1cad997a5f4424===../../images/tapal_tea.jpg|||3a1cad997a5f4424===../../images/tapal_tea.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||312bb4bfd4d5b45c===../../images/sugar_cheeni.jpg|||312bb4bfd4d5b45c===../../images/sugar_cheeni.jpg|||ed8560190a43778e===../../images/jazzcash_receipt.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg|||6f8ab16d71501f70===../../images/chakki_aata.jpg">
+    const STORAGE_KEY = 'jugnoo_karyana_split_v1';
+
+    const CATEGORIES = [
+      { id: 'Rashan', en: 'Rashan', ur: 'Rashan (Aata/Daal)' },
+      { id: 'Cooking Oil & Ghee', en: 'Cooking Oil & Ghee', ur: 'Tail aur Ghee' },
+      { id: 'Spices & Masala', en: 'Spices & Masala', ur: 'Masalay' },
+      { id: 'Tea & Beverages', en: 'Tea & Beverages', ur: 'Chai aur Mashroobat' },
+      { id: 'Dairy & Eggs', en: 'Dairy & Eggs', ur: 'Doodh aur Anday' },
+      { id: 'Household & Cleaning', en: 'Household & Cleaning', ur: 'Ghar ki Safai' }
+    ];
+
+    const DEFAULT_PRODUCTS = [
+      { id: 'p1', name: 'Chakki Fresh Aata', keywords: 'aata atta wheat flour', category: 'Rashan', basePrice: 145, unit: '1kg', weights: ['1kg', '5kg', '10kg'], inStock: true, discount: 8, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q' },
+      { id: 'p2', name: 'Super Kernel Basmati Rice', keywords: 'chawal rice basmati', category: 'Rashan', basePrice: 360, unit: '1kg', weights: ['500g', '1kg', '5kg'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDZVV4z2AaDn68sbmU4q8egGO8d1jM3zBUO1FrlmtlaI9WPp3unDWzBEalcGWLDbQRRvSQTRjgryZIuuhFeCtXAJxcMHFG66d0oTJlViYAIIrfRmF34nEzL9uJc3utZet_pLp1F_SWlz232_mIVcsCppBWOfJOAEWfn1cqKoDbLO5ezmWCwEShtj8bL4OQwzk66kykm791hpqxrSrDXdAo14DIWe61ZVFH99oi77ST1zdFRI2jZ' },
+      { id: 'p3', name: 'Red Daal Masoor', keywords: 'daal masoor lentils', category: 'Rashan', basePrice: 310, unit: '1kg', weights: ['250g', '500g', '1kg'], inStock: true, discount: 5, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDyOGa9ZJC1ZVL3OmrSrHopAjSYv95vSMfNkyqi1ODi5gtegA33pSv28HP2wh2UBcYDxJkN7shl3NDT6oePXJhzG9QFAXCB4FEBWfKN9ZpbolB5S6M5-heYikcGdiTMotJm52OUbpHk46g1CLb7mtfpvw_Lc2PZ2U3O3t6KY_ih1fwWbHxQt9_6Ha2S5DPWtbXmKn2RyDst-A0GgviVl5zar9rpjIDE2640CK3HhqeSzgzxiQ' },
+      { id: 'p4', name: 'Fine White Sugar (Cheeni)', keywords: 'cheeni sugar', category: 'Rashan', basePrice: 165, unit: '1kg', weights: ['500g', '1kg', '5kg'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAfQab9kVYN2boXR65E8oE4STo0BnFEz2e3XKZ8Tw5hii0Aqc-KSZ1H96OoCqIV41P2rncLmEdyzu6kMyYnR-dIhs2xyqNzrML6Ltek_K5Ta9Gqn6XLlP-NzpfqxnuMrwY1Er2z-YyY5xreQgGAyK6ZB4rfDbqLQhAN9ALxzMBDMdp0s1JJ6y8KNJHbDsGWSl9kUoMLJweU4whcc3Y4gVUqpfTULiWsyYU22SuLXH1ZeTIU1DA2' },
+      { id: 'p5', name: 'Dalda Cooking Oil Pouch', keywords: 'oil tail ghee cooking', category: 'Cooking Oil & Ghee', basePrice: 545, unit: '1L', weights: ['1L', '3L', '5L'], inStock: true, discount: 10, image: 'https://lh3.googleusercontent.com/aida/ALJJyrC3oOVNWcVFz7P0vfQUiO4oT8cIuKlX6Ozds4d6umeYgr8ttXU8aPEEcmmv4e90vGawWty9PfjTam3Jnfq0zgasQI537iHmGG4wq-TAvMINFP6wrj2wODKtdvYDCsqtY3ad469FmcKHgnFjRrCgwsS3zVUCXsrRS_t7f2LgE5dIeB5tHf2DwHUNuysBLcs8nWWALn2-38ms3XEfw5wK5BfakJNardBC4nOn6h62w2HBYNvziro' },
+      { id: 'p6', name: 'Habib Banaspati Ghee', keywords: 'ghee dalda', category: 'Cooking Oil & Ghee', basePrice: 530, unit: '1kg', weights: ['500g', '1kg'], inStock: false, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrC3oOVNWcVFz7P0vfQUiO4oT8cIuKlX6Ozds4d6umeYgr8ttXU8aPEEcmmv4e90vGawWty9PfjTam3Jnfq0zgasQI537iHmGG4wq-TAvMINFP6wrj2wODKtdvYDCsqtY3ad469FmcKHgnFjRrCgwsS3zVUCXsrRS_t7f2LgE5dIeB5tHf2DwHUNuysBLcs8nWWALn2-38ms3XEfw5wK5BfakJNardBC4nOn6h62w2HBYNvziro' },
+      { id: 'p7', name: 'Shan Biryani Masala', keywords: 'masala spices biryani', category: 'Spices & Masala', basePrice: 120, unit: '100g', weights: ['50g', '100g'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDyOGa9ZJC1ZVL3OmrSrHopAjSYv95vSMfNkyqi1ODi5gtegA33pSv28HP2wh2UBcYDxJkN7shl3NDT6oePXJhzG9QFAXCB4FEBWfKN9ZpbolB5S6M5-heYikcGdiTMotJm52OUbpHk46g1CLb7mtfpvw_Lc2PZ2U3O3t6KY_ih1fwWbHxQt9_6Ha2S5DPWtbXmKn2RyDst-A0GgviVl5zar9rpjIDE2640CK3HhqeSzgzxiQ' },
+      { id: 'p8', name: 'National Lal Mirch Powder', keywords: 'mirch chili spices', category: 'Spices & Masala', basePrice: 220, unit: '200g', weights: ['100g', '200g', '400g'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDyOGa9ZJC1ZVL3OmrSrHopAjSYv95vSMfNkyqi1ODi5gtegA33pSv28HP2wh2UBcYDxJkN7shl3NDT6oePXJhzG9QFAXCB4FEBWfKN9ZpbolB5S6M5-heYikcGdiTMotJm52OUbpHk46g1CLb7mtfpvw_Lc2PZ2U3O3t6KY_ih1fwWbHxQt9_6Ha2S5DPWtbXmKn2RyDst-A0GgviVl5zar9rpjIDE2640CK3HhqeSzgzxiQ' },
+      { id: 'p9', name: 'Tapal Danedar Tea', keywords: 'chai tea tapal', category: 'Tea & Beverages', basePrice: 690, unit: '400g', weights: ['200g', '400g', '900g'], inStock: true, discount: 5, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDj7Lj-zo2F1OI_-uO0lR_CPwM1VBAHPMbd9iqUwzcoC2J8achdgXSdiB_4nwwYXs8Td1GPSqt-T-SQMfoep9whRxwbGQ1XL8kawK7AjqvL0PohCrmsVBa0GuFfuB2ZEcH_tyXnHQCuNQ1qUGymDQUXOnBY3JChj5VkoC5eO2Htu5BbURXtMy2lzWUvkLDeX8h5iaUDi5oBCciv7co5oZ_ihKS20h6T2zUpTXEnHZH5nSuW' },
+      { id: 'p10', name: 'Rooh Afza Sharbat', keywords: 'sharbat rooh afza drink', category: 'Tea & Beverages', basePrice: 440, unit: '800ml', weights: ['800ml'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDj7Lj-zo2F1OI_-uO0lR_CPwM1VBAHPMbd9iqUwzcoC2J8achdgXSdiB_4nwwYXs8Td1GPSqt-T-SQMfoep9whRxwbGQ1XL8kawK7AjqvL0PohCrmsVBa0GuFfuB2ZEcH_tyXnHQCuNQ1qUGymDQUXOnBY3JChj5VkoC5eO2Htu5BbURXtMy2lzWUvkLDeX8h5iaUDi5oBCciv7co5oZ_ihKS20h6T2zUpTXEnHZH5nSuW' },
+      { id: 'p11', name: 'Olpers Full Cream Milk', keywords: 'doodh milk dairy', category: 'Dairy & Eggs', basePrice: 310, unit: '1L', weights: ['250ml', '1L'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q' },
+      { id: 'p12', name: 'Farm Fresh Eggs (Dozen)', keywords: 'anday eggs dairy', category: 'Dairy & Eggs', basePrice: 340, unit: '12 pcs', weights: ['6 pcs', '12 pcs'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q' },
+      { id: 'p13', name: 'Surf Excel Washing Powder', keywords: 'surf washing detergent cleaning', category: 'Household & Cleaning', basePrice: 490, unit: '1kg', weights: ['500g', '1kg', '2kg'], inStock: true, discount: 7, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAfQab9kVYN2boXR65E8oE4STo0BnFEz2e3XKZ8Tw5hii0Aqc-KSZ1H96OoCqIV41P2rncLmEdyzu6kMyYnR-dIhs2xyqNzrML6Ltek_K5Ta9Gqn6XLlP-NzpfqxnuMrwY1Er2z-YyY5xreQgGAyK6ZB4rfDbqLQhAN9ALxzMBDMdp0s1JJ6y8KNJHbDsGWSl9kUoMLJweU4whcc3Y4gVUqpfTULiWsyYU22SuLXH1ZeTIU1DA2' },
+      { id: 'p14', name: 'Lemon Max Dishwash Bar', keywords: 'bartan soap dishwash', category: 'Household & Cleaning', basePrice: 110, unit: '250g', weights: ['250g'], inStock: true, discount: 0, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAfQab9kVYN2boXR65E8oE4STo0BnFEz2e3XKZ8Tw5hii0Aqc-KSZ1H96OoCqIV41P2rncLmEdyzu6kMyYnR-dIhs2xyqNzrML6Ltek_K5Ta9Gqn6XLlP-NzpfqxnuMrwY1Er2z-YyY5xreQgGAyK6ZB4rfDbqLQhAN9ALxzMBDMdp0s1JJ6y8KNJHbDsGWSl9kUoMLJweU4whcc3Y4gVUqpfTULiWsyYU22SuLXH1ZeTIU1DA2' }
+    ];
+
+    const DEFAULT_ORDERS = [
+      {
+        id: 'ORD-1042',
+        customerName: 'Ayesha Siddiqui',
+        phone: '0321-8459210',
+        address: 'House 14-B, Street 6, Gulberg III, Lahore',
+        note: 'Fresh eggs dena please',
+        slot: 'Express (45-60 mins)',
+        paymentMethod: 'JazzCash',
+        tid: '0948271104',
+        receipt: 'https://lh3.googleusercontent.com/aida/ALJJyrBXosszGjLIIn-gNJ5OmlEC9qVhpi5aW3_FLnSdpjdQBKAkc43fSEdF0P9d_h4JwlWCsDkhL1lVasUtJ__iYLVexk7aHOEk7q7r777ZS1nf4lg_Y3x8_t4w0aA3LjmG4-mPX1p2MVAVZkng5nps38APRRT6nokBqr6rNrgcmAv6gle-oM0AwQcQmyciI8TsepoB9qycWXKELjTUhDyiB-wuJ6aCVO4T_V_sB_4QUMZ22AMPhs5SDSBsK64',
+        items: [
+          { productId: 'p1', name: 'Chakki Fresh Aata', weight: '5kg', price: 725, qty: 1 },
+          { productId: 'p5', name: 'Dalda Cooking Oil Pouch', weight: '1L', price: 545, qty: 2 },
+          { productId: 'p9', name: 'Tapal Danedar Tea', weight: '400g', price: 690, qty: 1 }
+        ],
+        subtotal: 2505,
+        deliveryFee: 0,
+        total: 2505,
+        status: 'Packed',
+        createdAt: '10:42 AM'
+      },
+      {
+        id: 'ORD-1041',
+        customerName: 'Usman Tariq',
+        phone: '0300-4412890',
+        address: 'Flat 302, Al-Rehman Heights, Model Town, Lahore',
+        note: 'Call before arriving',
+        slot: 'Scheduled Evening (5 PM - 8 PM)',
+        paymentMethod: 'COD',
+        tid: '',
+        receipt: '',
+        items: [
+          { productId: 'p2', name: 'Super Kernel Basmati Rice', weight: '1kg', price: 360, qty: 2 },
+          { productId: 'p4', name: 'Fine White Sugar (Cheeni)', weight: '1kg', price: 165, qty: 2 }
+        ],
+        subtotal: 1050,
+        deliveryFee: 100,
+        total: 1150,
+        status: 'Order Placed',
+        createdAt: '10:15 AM'
+      }
+    ];
+
+    const DEFAULT_SETTINGS = {
+      storeName: 'JUGNOO KARYANA STORE',
+      storeLogo: '',
+      deliveryFee: 100,
+      freeThreshold: 2000,
+      jazzcash: '0300-9876543 (Jugnoo Karyana)',
+      easypaisa: '0345-9876543 (Jugnoo Karyana)',
+      bank: 'Meezan Bank • PK42MEZN00028101045921'
+    };
+
+    const I18N = {
+      en: {
+        customerViewTag: 'Customer App',
+        deliveryArea: 'Gulberg / Model Town, Lahore',
+        tabShop: 'Shop',
+        tabCart: 'Cart',
+        tabOrders: 'Orders',
+        promoBadge: 'Jugnoo Special',
+        promoSub: 'Fresh Chakki Aata, Daalain & Cooking Oil delivered in 45 mins.',
+        addToCart: 'Add to Cart',
+        outOfStock: 'Out of Stock',
+        inStock: 'In Stock',
+        cartTitle: 'Your Shopping Cart',
+        continueShopping: 'Add More Items',
+        subtotalLabel: 'Subtotal',
+        deliveryFeeLabel: 'Delivery Fee',
+        grandTotalLabel: 'Grand Total',
+        deliveryDetailsTitle: 'Delivery & Payment Details',
+        fullNameLabel: 'Full Name *',
+        phoneLabel: 'Mobile Number *',
+        addressLabel: 'Complete Delivery Address *',
+        orderNoteLabel: 'Order Note (Optional)',
+        slotLabel: 'Delivery Slot',
+        paymentMethodLabel: 'Payment Method',
+        sendPaymentTo: 'Send payment to:',
+        placeOrderBtn: 'Place Order',
+        liveTrackingTitle: 'Live Order Tracking',
+        backToShop: 'Back to Shop',
+        reorderBtn: 'Re-order (Mahana Rashan)',
+        searchPlaceholder: 'Search Aata, Cheeni, Oil, Daal, Chai...',
+        inStockOnly: 'In Stock Only'
+      },
+      ur: {
+        customerViewTag: 'Customer App',
+        deliveryArea: 'Gulberg / Model Town, Lahore',
+        tabShop: 'Dukaan',
+        tabCart: 'Cart',
+        tabOrders: 'Orders',
+        promoBadge: 'Jugnoo Khaas Offer',
+        promoSub: 'Taaza Chakki Aata, Daalain aur Cooking Oil 45 min mein ghar par.',
+        addToCart: 'Cart mein dalein',
+        outOfStock: 'Maal Khatam',
+        inStock: 'Dastiyab',
+        cartTitle: 'Aap ka Shopping Cart',
+        continueShopping: 'Mazeed Samaan Dalein',
+        subtotalLabel: 'Samaan ka Total',
+        deliveryFeeLabel: 'Delivery Charges',
+        grandTotalLabel: 'Kul Raqam',
+        deliveryDetailsTitle: 'Pata aur Adaigi ki Tafseel',
+        fullNameLabel: 'Mukammal Naam *',
+        phoneLabel: 'Mobile Number *',
+        addressLabel: 'Ghar ka Mukammal Pata *',
+        orderNoteLabel: 'Koi Khaas Hidayat (Optional)',
+        slotLabel: 'Delivery ka Waqt',
+        paymentMethodLabel: 'Adaigi ka Tareeqa',
+        sendPaymentTo: 'Raqam is account par bhejein:',
+        placeOrderBtn: 'Order Karein',
+        liveTrackingTitle: 'Order ki Live Surat-e-Haal',
+        backToShop: 'Dukaan par wapas',
+        reorderBtn: 'Dobara Order Karein (Mahana Rashan)',
+        searchPlaceholder: 'Aata, Cheeni, Oil, Daal dhoondein...',
+        inStockOnly: 'Sirf Dastiyab'
+      }
+    };
+
+    let state = loadState();
+    let selectedWeights = {};
+    let newProdPhotoBase64 = '';
+    let checkoutReceiptBase64 = '';
+    let inStockOnlyFilter = false;
+    let activeCategoryPill = CATEGORIES[0].id;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            lang: parsed.lang || 'en',
+            products: Array.isArray(parsed.products) && parsed.products.length ? parsed.products : JSON.parse(JSON.stringify(DEFAULT_PRODUCTS)),
+            cart: Array.isArray(parsed.cart) ? parsed.cart : [],
+            orders: Array.isArray(parsed.orders) ? parsed.orders : JSON.parse(JSON.stringify(DEFAULT_ORDERS)),
+            settings: { ...DEFAULT_SETTINGS, ...(parsed.settings || {}) }
+          };
+        }
+      } catch (e) {}
+      return {
+        lang: 'en',
+        products: JSON.parse(JSON.stringify(DEFAULT_PRODUCTS)),
+        cart: [],
+        orders: JSON.parse(JSON.stringify(DEFAULT_ORDERS)),
+        settings: JSON.parse(JSON.stringify(DEFAULT_SETTINGS))
+      };
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        return true;
+      } catch (e) {
+        if (e && e.name === 'QuotaExceededError') {
+          showToast('Storage full! Please use smaller product photos.', 'error');
+        }
+        return false;
+      }
+    }
+
+    function showToast(msg, type = 'success') {
+      const wrap = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const bg = type === 'error' ? 'bg-error text-on-error' : 'bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary';
+      el.className = `${bg} px-4 py-2.5 rounded-md shadow-md text-label-md flex items-center gap-2 pointer-events-auto`;
+      el.innerHTML = `<span class="material-symbols-outlined text-[18px]">${type === 'error' ? 'error' : 'check_circle'}</span><span>${msg}</span>`;
+      wrap.appendChild(el);
+      setTimeout(() => el.remove(), 3000);
+    }
+
+    function getWeightMultiplier(weight) {
+      if (!weight) return 1;
+      const w = weight.toLowerCase();
+      if (w === '250g' || w === '250ml') return 0.25;
+      if (w === '500g' || w === '6 pcs') return 0.5;
+      if (w === '5kg' || w === '5l') return 5;
+      if (w === '10kg') return 10;
+      if (w === '3l') return 3;
+      if (w === '2kg') return 2;
+      if (w === '900g') return 2.2;
+      if (w === '50g') return 0.5;
+      if (w === '400g') return 2;
+      return 1;
+    }
+
+    function getProductPriceForWeight(product, weight) {
+      const mult = getWeightMultiplier(weight);
+      const raw = Math.round(product.basePrice * mult);
+      if (product.discount > 0) return Math.round(raw * (1 - product.discount / 100));
+      return raw;
+    }
+
+    function setLanguage(lang) {
+      state.lang = lang;
+      saveState();
+      applyLanguage();
+      renderCustomerCatalog();
+      renderCart();
+      renderCustomerOrders();
+    }
+
+    function applyLanguage() {
+      const dict = I18N[state.lang];
+      document.getElementById('lang-btn-en').className = `px-2.5 py-1 rounded-full text-label-sm transition-colors ${state.lang === 'en' ? 'bg-light-surface dark:bg-dark-primary text-light-primary dark:text-dark-on-primary' : 'text-light-on-primary dark:text-dark-on-primary-container'}`;
+      document.getElementById('lang-btn-ur').className = `px-2.5 py-1 rounded-full text-label-sm transition-colors ${state.lang === 'ur' ? 'bg-light-surface dark:bg-dark-primary text-light-primary dark:text-dark-on-primary' : 'text-light-on-primary dark:text-dark-on-primary-container'}`;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.getElementById('customer-search-input').placeholder = dict.searchPlaceholder;
+      document.getElementById('customer-promo-headline').textContent = state.lang === 'ur'
+        ? `Rs. ${state.settings.freeThreshold.toLocaleString()} se oopar order par Free Delivery`
+        : `Free Delivery on orders above Rs. ${state.settings.freeThreshold.toLocaleString()}`;
+    }
+
+    function switchMobilePanel(panel) {
+      const cust = document.getElementById('customer-panel');
+      const adm = document.getElementById('admin-panel');
+      const btnC = document.getElementById('mobile-tab-customer');
+      const btnA = document.getElementById('mobile-tab-admin');
+      if (panel === 'customer') {
+        cust.classList.remove('hidden'); cust.classList.add('flex');
+        adm.classList.add('hidden'); adm.classList.remove('flex');
+        btnC.className = 'px-3 py-1.5 rounded-full text-label-md transition-colors bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary';
+        btnA.className = 'px-3 py-1.5 rounded-full text-label-md transition-colors text-light-on-primary dark:text-dark-on-primary-container';
+      } else {
+        adm.classList.remove('hidden'); adm.classList.add('flex');
+        cust.classList.add('hidden'); cust.classList.remove('flex');
+        btnA.className = 'px-3 py-1.5 rounded-full text-label-md transition-colors bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary';
+        btnC.className = 'px-3 py-1.5 rounded-full text-label-md transition-colors text-light-on-primary dark:text-dark-on-primary-container';
+      }
+    }
+
+    function setCustomerTab(tab) {
+      ['shop', 'cart', 'orders'].forEach(t => {
+        document.getElementById(`cust-view-${t}`).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById(`cust-nav-${t}`);
+        btn.className = t === tab
+          ? 'px-2.5 py-1 rounded-full text-label-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors flex items-center gap-1'
+          : 'px-2.5 py-1 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1';
+      });
+      document.getElementById('customer-search-wrap').classList.toggle('hidden', tab !== 'shop');
+      document.getElementById('category-pills-bar').classList.toggle('hidden', tab !== 'shop');
+      if (tab === 'cart') renderCart();
+      if (tab === 'orders') renderCustomerOrders();
+    }
+
+    function setAdminTab(tab) {
+      ['orders', 'inventory', 'settings'].forEach(t => {
+        document.getElementById(`admin-view-${t}`).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById(`admin-nav-${t}`);
+        btn.className = t === tab
+          ? 'px-3 py-1.5 rounded-full text-label-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors flex items-center gap-1'
+          : 'px-3 py-1.5 rounded-full text-label-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors flex items-center gap-1';
+      });
+      if (tab === 'orders') renderAdminOrders();
+      if (tab === 'inventory') renderAdminInventory();
+      if (tab === 'settings') populateSettingsForm();
+    }
+
+    function clearSearch() {
+      document.getElementById('customer-search-input').value = '';
+      renderCustomerCatalog();
+    }
+
+    function scrollToCategory(catId) {
+      activeCategoryPill = catId;
+      renderCategoryPills();
+      const target = document.getElementById(`cat-sec-${catId.replace(/[^a-zA-Z0-9]/g, '')}`);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function toggleInStockFilter() {
+      inStockOnlyFilter = !inStockOnlyFilter;
+      const btn = document.getElementById('in-stock-filter-btn');
+      btn.className = inStockOnlyFilter
+        ? 'shrink-0 px-2.5 py-1.5 rounded-full text-label-sm border border-light-primary dark:border-dark-primary bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center gap-1 transition-colors'
+        : 'shrink-0 px-2.5 py-1.5 rounded-full text-label-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface flex items-center gap-1 transition-colors';
+      renderCustomerCatalog();
+    }
+
+    function renderCategoryPills() {
+      const bar = document.getElementById('category-pills-bar');
+      bar.innerHTML = CATEGORIES.map(c => `
+        <button onclick="scrollToCategory('${c.id}')" class="shrink-0 px-3 py-1.5 rounded-full text-label-md border border-light-outline-variant dark:border-dark-outline-variant ${activeCategoryPill === c.id ? 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-light-primary/40 dark:border-dark-primary/40' : 'bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface'} transition-colors">
+          ${state.lang === 'ur' ? c.ur : c.en}
+        </button>
+      `).join('');
+    }
+
+    function selectProductWeight(productId, weight) {
+      selectedWeights[productId] = weight;
+      renderCustomerCatalog();
+    }
+
+    function renderCustomerCatalog() {
+      const query = document.getElementById('customer-search-input').value.trim().toLowerCase();
+      document.getElementById('clear-search-btn').classList.toggle('hidden', !query);
+      renderCategoryPills();
+
+      const container = document.getElementById('customer-categories-container');
+      const dict = I18N[state.lang];
+      let html = '';
+
+      CATEGORIES.forEach(cat => {
+        const items = state.products.filter(p => {
+          if (p.category !== cat.id) return false;
+          if (inStockOnlyFilter && !p.inStock) return false;
+          if (!query) return true;
+          return p.name.toLowerCase().includes(query) || (p.keywords && p.keywords.toLowerCase().includes(query)) || p.category.toLowerCase().includes(query);
+        });
+        if (items.length === 0) return;
+
+        const secId = `cat-sec-${cat.id.replace(/[^a-zA-Z0-9]/g, '')}`;
+        html += `
+          <div id="${secId}" class="scroll-mt-44 space-y-3">
+            <div class="flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant pb-1.5">
+              <h3 class="font-display font-bold text-title-lg text-light-on-surface dark:text-dark-on-surface">${state.lang === 'ur' ? cat.ur : cat.en}</h3>
+              <span class="px-2 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm tabular-nums">${items.length} items</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              ${items.map(p => {
+                const activeWeight = selectedWeights[p.id] || p.weights[0] || p.unit;
+                const mult = getWeightMultiplier(activeWeight);
+                const originalPrice = Math.round(p.basePrice * mult);
+                const price = getProductPriceForWeight(p, activeWeight);
+                const cartItem = state.cart.find(c => c.productId === p.id && c.weight === activeWeight);
+                const qty = cartItem ? cartItem.qty : 0;
+
+                return `
+                  <article class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary/60 dark:hover:border-dark-primary/60 p-2.5 flex flex-col justify-between shadow-sm transition-colors">
+                    <div>
+                      <div class="relative h-32 rounded-md bg-light-surface dark:bg-dark-surface-container-high overflow-hidden mb-2">
+                        <img src="${p.image || 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'}" onerror="this.src='https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'" alt="${p.name}" class="w-full h-full object-cover ${!p.inStock ? 'opacity-50 grayscale' : ''}" />
+                        ${p.discount > 0 ? `<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm">-${p.discount}%</span>` : ''}
+                        <span class="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded-sm text-label-sm ${p.inStock ? 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container' : 'bg-error text-on-error'}">
+                          ${p.inStock ? dict.inStock : dict.outOfStock}
+                        </span>
+                      </div>
+                      <h4 class="font-title font-semibold text-body-md text-light-on-surface dark:text-dark-on-surface leading-snug text-balance">${p.name}</h4>
+                      <div class="flex flex-wrap gap-1 mt-1.5">
+                        ${(p.weights || [p.unit]).map(w => `
+                          <button type="button" onclick="selectProductWeight('${p.id}', '${w}')" class="px-1.5 py-0.5 rounded-sm text-label-sm border ${activeWeight === w ? 'bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border-light-primary dark:border-dark-primary' : 'bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border-light-outline-variant dark:border-dark-outline-variant'}">
+                            ${w}
+                          </button>
+                        `).join('')}
+                      </div>
+                    </div>
+
+                    <div class="mt-3 pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant flex items-center justify-between gap-1">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary font-bold tabular-nums">Rs. ${price.toLocaleString()}</span>
+                        ${p.discount > 0 ? `<span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant line-through tabular-nums">Rs. ${originalPrice.toLocaleString()}</span>` : ''}
+                      </div>
+                      ${!p.inStock ? `
+                        <button disabled class="px-2 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm cursor-not-allowed">${dict.outOfStock}</button>
+                      ` : qty === 0 ? `
+                        <button onclick="updateCart('${p.id}', '${activeWeight}', 1)" class="px-2.5 py-1 rounded-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-sm font-bold transition-colors">
+                          + ${dict.addToCart}
+                        </button>
+                      ` : `
+                        <div class="flex items-center gap-1.5 bg-light-primary-container dark:bg-dark-primary-container rounded-sm px-1.5 py-0.5">
+                          <button onclick="updateCart('${p.id}', '${activeWeight}', -1)" class="w-5 h-5 rounded-sm bg-light-surface dark:bg-dark-surface text-light-primary dark:text-dark-primary font-bold flex items-center justify-center">-</button>
+                          <span class="font-mono text-label-md text-light-on-primary-container dark:text-dark-on-primary-container tabular-nums">${qty}</span>
+                          <button onclick="updateCart('${p.id}', '${activeWeight}', 1)" class="w-5 h-5 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-bold flex items-center justify-center">+</button>
+                        </div>
+                      `}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      if (!html) {
+        html = `<div class="text-center py-12 text-light-on-surface-variant dark:text-dark-on-surface-variant">No products matched "${query}". Try "Aata", "Cheeni", or "Oil".</div>`;
+      }
+      container.innerHTML = html;
+      updateCartBadge();
+    }
+
+    function updateCart(productId, weight, delta) {
+      const product = state.products.find(p => p.id === productId);
+      if (!product || !product.inStock) return;
+      const idx = state.cart.findIndex(c => c.productId === productId && c.weight === weight);
+      if (idx === -1 && delta > 0) {
+        state.cart.push({ productId, name: product.name, weight, price: getProductPriceForWeight(product, weight), qty: 1, image: product.image });
+      } else if (idx !== -1) {
+        state.cart[idx].qty += delta;
+        if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      }
+      saveState();
+      renderCustomerCatalog();
+      if (!document.getElementById('cust-view-cart').classList.contains('hidden')) renderCart();
+    }
+
+    function updateCartBadge() {
+      document.getElementById('cart-badge-count').textContent = state.cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function renderCart() {
+      const wrap = document.getElementById('cart-items-container');
+      if (state.cart.length === 0) {
+        wrap.innerHTML = `
+          <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 text-center space-y-2">
+            <span class="material-symbols-outlined text-[36px] text-light-on-surface-variant dark:text-dark-on-surface-variant">shopping_basket</span>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Your cart is empty. Add Atta, Oil, or Daal from the shop!</p>
+          </div>
+        `;
+      } else {
+        wrap.innerHTML = state.cart.map(item => `
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <img src="${item.image || 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'}" onerror="this.src='https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'" class="w-12 h-12 rounded-sm object-cover border border-light-outline-variant dark:border-dark-outline-variant" />
+              <div>
+                <p class="font-title font-semibold text-body-md text-light-on-surface dark:text-dark-on-surface">${item.name}</p>
+                <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">${item.weight} • Rs. ${item.price.toLocaleString()} each</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="flex items-center gap-1.5 bg-light-surface-container dark:bg-dark-surface-container-high rounded-sm px-1.5 py-1">
+                <button onclick="updateCart('${item.productId}', '${item.weight}', -1)" class="w-6 h-6 rounded-sm bg-light-surface dark:bg-dark-surface text-light-primary dark:text-dark-primary font-bold">-</button>
+                <span class="font-mono text-label-md tabular-nums px-1">${item.qty}</span>
+                <button onclick="updateCart('${item.productId}', '${item.weight}', 1)" class="w-6 h-6 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-bold">+</button>
+              </div>
+              <span class="font-mono text-mono-md font-bold tabular-nums w-20 text-right">Rs. ${(item.price * item.qty).toLocaleString()}</span>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const freeThreshold = Number(state.settings.freeThreshold) || 2000;
+      const deliveryFee = subtotal === 0 ? 0 : (subtotal >= freeThreshold ? 0 : Number(state.settings.deliveryFee));
+      const total = subtotal + deliveryFee;
+
+      document.getElementById('bill-subtotal').textContent = `Rs. ${subtotal.toLocaleString()}`;
+      document.getElementById('bill-delivery').textContent = deliveryFee === 0 && subtotal > 0 ? 'FREE' : `Rs. ${deliveryFee.toLocaleString()}`;
+      document.getElementById('bill-total').textContent = `Rs. ${total.toLocaleString()}`;
+
+      const hint = document.getElementById('free-delivery-hint');
+      hint.textContent = subtotal === 0
+        ? `Free delivery on orders above Rs. ${freeThreshold.toLocaleString()}`
+        : (subtotal >= freeThreshold ? 'Congratulations! You unlocked FREE delivery.' : `Add Rs. ${(freeThreshold - subtotal).toLocaleString()} more for FREE delivery!`);
+      togglePaymentDetails();
+    }
+
+    function togglePaymentDetails() {
+      const method = document.querySelector('input[name="paymentMethod"]:checked')?.value || 'COD';
+      const box = document.getElementById('online-payment-box');
+      const info = document.getElementById('payment-account-info');
+      if (method === 'COD') {
+        box.classList.add('hidden');
+      } else {
+        box.classList.remove('hidden');
+        if (method === 'JazzCash') info.textContent = state.settings.jazzcash;
+        if (method === 'EasyPaisa') info.textContent = state.settings.easypaisa;
+        if (method === 'Bank Transfer') info.textContent = state.settings.bank;
+      }
+    }
+
+    function handleReceiptUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        checkoutReceiptBase64 = e.target.result;
+        document.getElementById('chk-receipt-preview').src = checkoutReceiptBase64;
+        document.getElementById('chk-receipt-preview-wrap').classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function placeOrder(event) {
+      event.preventDefault();
+      if (state.cart.length === 0) { showToast('Cart is empty! Add items first.', 'error'); return; }
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const deliveryFee = subtotal >= state.settings.freeThreshold ? 0 : Number(state.settings.deliveryFee);
+      const newOrder = {
+        id: 'ORD-' + Math.floor(1043 + Math.random() * 8900),
+        customerName: document.getElementById('chk-name').value.trim(),
+        phone: document.getElementById('chk-phone').value.trim(),
+        address: document.getElementById('chk-address').value.trim(),
+        note: document.getElementById('chk-note').value.trim(),
+        slot: document.querySelector('input[name="deliverySlot"]:checked').value,
+        paymentMethod: document.querySelector('input[name="paymentMethod"]:checked').value,
+        tid: document.getElementById('chk-tid').value.trim(),
+        receipt: checkoutReceiptBase64,
+        items: JSON.parse(JSON.stringify(state.cart)),
+        subtotal,
+        deliveryFee,
+        total: subtotal + deliveryFee,
+        status: 'Order Placed',
+        createdAt: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+      };
+
+      state.orders.unshift(newOrder);
+      state.cart = [];
+      checkoutReceiptBase64 = '';
+      saveState();
+      document.getElementById('checkout-form').reset();
+      document.getElementById('chk-receipt-preview-wrap').classList.add('hidden');
+
+      const banner = document.getElementById('admin-new-order-banner');
+      document.getElementById('admin-new-order-desc').textContent = `${newOrder.id} from ${newOrder.customerName} — Rs. ${newOrder.total.toLocaleString()} (${newOrder.paymentMethod})`;
+      banner.classList.remove('hidden');
+
+      renderCustomerCatalog();
+      renderAdminKPIs();
+      renderAdminOrders();
+      setCustomerTab('orders');
+      showToast(`Order ${newOrder.id} placed!`);
+    }
+
+    function dismissOrderAlert() {
+      document.getElementById('admin-new-order-banner').classList.add('hidden');
+    }
+
+    function renderCustomerOrders() {
+      const wrap = document.getElementById('customer-orders-list');
+      const dict = I18N[state.lang];
+      const steps = ['Order Placed', 'Packed', 'Out for Delivery', 'Delivered'];
+      if (state.orders.length === 0) {
+        wrap.innerHTML = `<p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-center py-8">No orders placed yet.</p>`;
+        return;
+      }
+      wrap.innerHTML = state.orders.map(ord => {
+        const currentIdx = steps.indexOf(ord.status);
+        const isCancelled = ord.status === 'Cancelled';
+        return `
+          <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 space-y-3 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant dark:border-dark-outline-variant pb-2">
+              <div>
+                <span class="font-mono text-mono-md font-bold text-light-primary dark:text-dark-primary">${ord.id}</span>
+                <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant ml-2">${ord.createdAt} • ${ord.slot}</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-label-sm ${isCancelled ? 'bg-error text-on-error' : 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'}">${ord.status}</span>
+            </div>
+            ${!isCancelled ? `
+              <div class="grid grid-cols-4 gap-1.5 pt-1">
+                ${steps.map((s, idx) => `
+                  <div class="text-center space-y-1">
+                    <div class="h-1.5 rounded-full ${idx <= currentIdx ? 'bg-light-primary dark:bg-dark-primary' : 'bg-light-surface-container-high dark:bg-dark-surface-container-high'}"></div>
+                    <span class="block text-label-sm ${idx <= currentIdx ? 'text-light-primary dark:text-dark-primary font-bold' : 'text-light-on-surface-variant dark:text-dark-on-surface-variant'}">${s}</span>
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+            <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              ${ord.items.map(i => `${i.qty}x ${i.name} (${i.weight})`).join(', ')}
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+              <span class="font-mono text-mono-md font-bold text-light-on-surface dark:text-dark-on-surface tabular-nums">Total: Rs. ${ord.total.toLocaleString()}</span>
+              <button onclick="reorderMahanaRashan('${ord.id}')" class="px-3 py-1.5 rounded-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary text-label-md font-bold flex items-center gap-1">
+                <span class="material-symbols-outlined text-[16px]">replay</span>
+                ${dict.reorderBtn}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function reorderMahanaRashan(orderId) {
+      const ord = state.orders.find(o => o.id === orderId);
+      if (!ord) return;
+      ord.items.forEach(item => {
+        const prod = state.products.find(p => p.id === item.productId);
+        if (prod && prod.inStock) {
+          const existing = state.cart.find(c => c.productId === item.productId && c.weight === item.weight);
+          if (existing) existing.qty += item.qty;
+          else state.cart.push({ productId: item.productId, name: item.name, weight: item.weight, price: item.price, qty: item.qty, image: prod.image });
+        }
+      });
+      saveState();
+      updateCartBadge();
+      setCustomerTab('cart');
+      showToast('Items added to Cart!');
+    }
+
+    function renderAdminKPIs() {
+      const activeOrders = state.orders.filter(o => o.status !== 'Cancelled');
+      const revenue = activeOrders.reduce((s, o) => s + o.total, 0);
+      const pendingCod = activeOrders.filter(o => o.paymentMethod === 'COD' && o.status !== 'Delivered').reduce((s, o) => s + o.total, 0);
+      const oosCount = state.products.filter(p => !p.inStock).length;
+      const pendingCount = activeOrders.filter(o => o.status === 'Order Placed' || o.status === 'Packed').length;
+
+      document.getElementById('kpi-orders').textContent = activeOrders.length;
+      document.getElementById('kpi-revenue').textContent = `Rs. ${revenue.toLocaleString()}`;
+      document.getElementById('kpi-cod').textContent = `Rs. ${pendingCod.toLocaleString()}`;
+      document.getElementById('kpi-oos').textContent = oosCount;
+      document.getElementById('admin-pending-count').textContent = pendingCount;
+      document.getElementById('mobile-admin-badge').textContent = pendingCount;
+    }
+
+    function updateOrderStatus(orderId, newStatus) {
+      const ord = state.orders.find(o => o.id === orderId);
+      if (!ord) return;
+      ord.status = newStatus;
+      saveState();
+      renderAdminKPIs();
+      renderAdminOrders();
+      renderCustomerOrders();
+      showToast(`Order ${orderId} marked as ${newStatus}`);
+    }
+
+    function renderAdminOrders() {
+      const wrap = document.getElementById('admin-orders-list');
+      if (state.orders.length === 0) {
+        wrap.innerHTML = `<div class="p-6 text-center bg-light-surface dark:bg-dark-surface-container rounded-lg border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant">No orders yet.</div>`;
+        return;
+      }
+      wrap.innerHTML = state.orders.map(ord => `
+        <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-4 shadow-sm space-y-3">
+          <div class="flex flex-wrap items-start justify-between gap-2 border-b border-light-outline-variant dark:border-dark-outline-variant pb-2.5">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-mono-md font-bold text-light-primary dark:text-dark-primary">${ord.id}</span>
+                <span class="font-display font-bold text-title-md text-light-on-surface dark:text-dark-on-surface">${ord.customerName}</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5">${ord.address}</p>
+              ${ord.note ? `<p class="text-body-sm text-warning dark:text-dark-secondary font-semibold mt-0.5">Note: "${ord.note}"</p>` : ''}
+            </div>
+            <div class="flex items-center gap-1.5">
+              <a href="tel:${ord.phone}" class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface text-label-sm flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px]">call</span> Call
+              </a>
+              <a href="https://wa.me/${ord.phone.replace(/[^0-9]/g, '')}" target="_blank" class="px-2.5 py-1 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container text-label-sm flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px]">chat</span> WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 text-body-sm">
+            <ul class="space-y-0.5 text-light-on-surface dark:text-dark-on-surface">
+              ${ord.items.map(i => `<li>• <span class="font-semibold">${i.qty}x</span> ${i.name} (${i.weight}) — Rs. ${(i.price * i.qty).toLocaleString()}</li>`).join('')}
+            </ul>
+            <div class="text-right space-y-1">
+              <p class="font-mono text-title-md font-bold text-light-primary dark:text-dark-primary tabular-nums">Rs. ${ord.total.toLocaleString()}</p>
+              <span class="inline-block px-2 py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container text-label-sm">${ord.paymentMethod}${ord.tid ? ' • TID: ' + ord.tid : ''}</span>
+              ${ord.receipt ? `<div class="flex justify-end mt-1"><img src="${ord.receipt}" alt="Payment Receipt" class="w-14 h-14 object-cover rounded-sm border border-light-outline-variant dark:border-dark-outline-variant" /></div>` : ''}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+            <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Status: <strong class="text-light-on-surface dark:text-dark-on-surface">${ord.status}</strong></span>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="updateOrderStatus('${ord.id}', 'Order Placed')" class="px-2.5 py-1 rounded-sm text-label-sm border border-light-outline-variant dark:border-dark-outline-variant">Accept</button>
+              <button onclick="updateOrderStatus('${ord.id}', 'Packed')" class="px-2.5 py-1 rounded-sm text-label-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">Pack</button>
+              <button onclick="updateOrderStatus('${ord.id}', 'Out for Delivery')" class="px-2.5 py-1 rounded-sm text-label-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">Dispatch</button>
+              <button onclick="updateOrderStatus('${ord.id}', 'Delivered')" class="px-2.5 py-1 rounded-sm text-label-sm bg-success text-on-success">Deliver</button>
+              <button onclick="updateOrderStatus('${ord.id}', 'Cancelled')" class="px-2.5 py-1 rounded-sm text-label-sm text-error dark:text-dark-secondary border border-error/30 dark:border-dark-secondary/40">Cancel</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function previewNewProductPhoto(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        newProdPhotoBase64 = e.target.result;
+        const img = document.getElementById('new-prod-preview');
+        img.src = newProdPhotoBase64;
+        img.classList.remove('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function addNewProduct(event) {
+      event.preventDefault();
+      const name = document.getElementById('new-prod-name').value.trim();
+      const category = document.getElementById('new-prod-cat').value;
+      const basePrice = Number(document.getElementById('new-prod-price').value);
+      const unit = document.getElementById('new-prod-unit').value.trim() || '1kg';
+      const inStock = document.getElementById('new-prod-stock').checked;
+
+      state.products.unshift({
+        id: 'p-' + Date.now(),
+        name,
+        keywords: name.toLowerCase(),
+        category,
+        basePrice,
+        unit,
+        weights: [unit],
+        inStock,
+        discount: 0,
+        image: newProdPhotoBase64 || 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'
+      });
+
+      if (saveState()) showToast(`${name} added to inventory!`);
+      newProdPhotoBase64 = '';
+      document.getElementById('add-product-form').reset();
+      document.getElementById('new-prod-preview').classList.add('hidden');
+      renderAdminInventory();
+      renderAdminKPIs();
+      renderCustomerCatalog();
+    }
+
+    function updateProductPrice(productId, newPrice) {
+      const p = state.products.find(x => x.id === productId);
+      if (!p) return;
+      p.basePrice = Math.max(1, Number(newPrice) || p.basePrice);
+      saveState();
+      renderCustomerCatalog();
+      showToast(`Price updated for ${p.name}`);
+    }
+
+    function toggleProductStock(productId) {
+      const p = state.products.find(x => x.id === productId);
+      if (!p) return;
+      p.inStock = !p.inStock;
+      saveState();
+      renderAdminInventory();
+      renderAdminKPIs();
+      renderCustomerCatalog();
+    }
+
+    function changeProductPhoto(productId, event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const p = state.products.find(x => x.id === productId);
+        if (!p) return;
+        const oldImg = p.image;
+        p.image = e.target.result;
+        if (saveState()) {
+          renderAdminInventory();
+          renderCustomerCatalog();
+          showToast(`Photo updated for ${p.name}!`);
+        } else {
+          p.image = oldImg;
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderAdminInventory() {
+      const wrap = document.getElementById('admin-inventory-list');
+      wrap.innerHTML = CATEGORIES.map(cat => {
+        const items = state.products.filter(p => p.category === cat.id);
+        if (!items.length) return '';
+        return `
+          <div class="space-y-2">
+            <h4 class="font-display font-bold text-title-md text-light-on-surface dark:text-dark-on-surface border-b border-light-outline-variant dark:border-dark-outline-variant pb-1">${cat.en} (${items.length})</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${items.map(p => `
+                <div class="rounded-md bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-3 flex items-center gap-3 shadow-sm">
+                  <img src="${p.image || 'https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'}" onerror="this.src='https://lh3.googleusercontent.com/aida/ALJJyrAJUKf0VNjUlJINLv0lH7WwLmFoFiic6rlbb7vjlqGjPE3s7KErIlalMg0TbV1BNwoKgs2bDzw_WrK8Bo6nvZ5bTxTrhiYy6JvKqHv1uvwmgBMMuu49P3Kpotp9CqlXNw1Gu0RVZiMwjh0Fz8hqKVEyjg-hvbrZ2oKZ_e36L33qASaEq-nujVcGG8aQKaG6Tu1xY5UfDh6IeNNX5H9nj16hVLIAAk2hqE71UfI6dnL3EbH63Q'" class="w-14 h-14 rounded-sm object-cover border border-light-outline-variant dark:border-dark-outline-variant shrink-0" />
+                  <div class="flex-1 min-w-0 space-y-1.5">
+                    <p class="font-title font-semibold text-body-md text-light-on-surface dark:text-dark-on-surface truncate">${p.name}</p>
+                    <div class="flex items-center gap-2">
+                      <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Rs.</span>
+                      <input type="number" value="${p.basePrice}" onchange="updateProductPrice('${p.id}', this.value)" class="w-20 px-2 py-0.5 rounded-sm bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-sm font-mono tabular-nums" />
+                      <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">/ ${p.unit}</span>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                      <label class="inline-flex items-center gap-1.5 cursor-pointer text-label-sm">
+                        <input type="checkbox" ${p.inStock ? 'checked' : ''} onchange="toggleProductStock('${p.id}')" class="rounded text-light-primary dark:text-dark-primary" />
+                        <span class="${p.inStock ? 'text-success dark:text-dark-primary' : 'text-error dark:text-dark-secondary'}">${p.inStock ? 'In Stock' : 'Out of Stock'}</span>
+                      </label>
+                      <label class="cursor-pointer inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-light-surface-container dark:bg-dark-surface-container-high text-label-sm text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant">
+                        <span class="material-symbols-outlined text-[14px]">photo_camera</span>
+                        <span>Change Photo</span>
+                        <input type="file" accept="image/*" onchange="changeProductPhoto('${p.id}', event)" class="hidden" />
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function populateSettingsForm() {
+      document.getElementById('set-store-name').value = state.settings.storeName;
+      document.getElementById('set-delivery-fee').value = state.settings.deliveryFee;
+      document.getElementById('set-free-threshold').value = state.settings.freeThreshold;
+      document.getElementById('set-jazzcash').value = state.settings.jazzcash;
+      document.getElementById('set-easypaisa').value = state.settings.easypaisa;
+      document.getElementById('set-bank').value = state.settings.bank;
+    }
+
+    function applyBranding() {
+      document.getElementById('global-store-name').textContent = state.settings.storeName;
+      const logoWrap = document.getElementById('global-logo-wrap');
+      if (state.settings.storeLogo) {
+        logoWrap.innerHTML = `<img src="${state.settings.storeLogo}" alt="Store Logo" class="w-full h-full object-cover" />`;
+      }
+    }
+
+    function handleLogoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        state.settings.storeLogo = e.target.result;
+        if (saveState()) { applyBranding(); showToast('Store Logo updated!'); }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetStoreLogo() {
+      state.settings.storeLogo = '';
+      saveState();
+      location.reload();
+    }
+
+    function saveStoreSettings(event) {
+      event.preventDefault();
+      state.settings.storeName = document.getElementById('set-store-name').value.trim() || DEFAULT_SETTINGS.storeName;
+      state.settings.deliveryFee = Number(document.getElementById('set-delivery-fee').value) || 0;
+      state.settings.freeThreshold = Number(document.getElementById('set-free-threshold').value) || 2000;
+      state.settings.jazzcash = document.getElementById('set-jazzcash').value.trim();
+      state.settings.easypaisa = document.getElementById('set-easypaisa').value.trim();
+      state.settings.bank = document.getElementById('set-bank').value.trim();
+      saveState();
+      applyBranding();
+      applyLanguage();
+      renderCart();
+      showToast('Store settings saved!');
+    }
+
+    function resetDemoData() {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      state = loadState();
+      applyBranding();
+      applyLanguage();
+      renderCustomerCatalog();
+      renderAdminKPIs();
+      renderAdminOrders();
+      renderAdminInventory();
+      populateSettingsForm();
+      showToast('Demo data reset to defaults');
+    }
+
+    applyBranding();
+    applyLanguage();
+    renderCustomerCatalog();
+    renderAdminKPIs();
+    renderAdminOrders();
+  </script>
+
+
+</body></html>
